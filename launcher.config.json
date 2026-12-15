@@ -2,7 +2,7 @@
   "_note": "QARIN launcher settings. This file sits next to QARIN.exe and points the launcher at its update host.",
   "game": {
     "name": "QARIN",
-    "executable": "bin\Qarin.exe",
+    "executable": "bin/Qarin.exe",
     "arguments": [],
     "installDir": "%LOCALAPPDATA%\Qarin"
   },
