@@ -1,0 +1,18 @@
+{
+  "_note": "QARIN launcher settings. This file sits next to QARIN.exe and points the launcher at its update host.",
+  "game": {
+    "name": "QARIN",
+    "executable": "bin\Qarin.exe",
+    "arguments": [],
+    "installDir": "%LOCALAPPDATA%\Qarin"
+  },
+  "update": {
+    "manifestUrl": "https://github.com/Kaiox1290/qarin-releases/releases/download/v1.0.1-payload/manifest-v2.json",
+    "contentUrl": "https://github.com/Kaiox1290/qarin-releases/releases/tag/v1.0.1-payload",
+    "launcherManifestUrl": "https://github.com/Kaiox1290/qarin-releases/releases/download/v1.0.1-payload/manifest-v2.json"
+  },
+  "countdown": {
+    "targetDate": "",
+    "label": "EARLY ACCESS"
+  }
+}
