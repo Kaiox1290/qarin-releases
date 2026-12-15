@@ -1,0 +1,47 @@
+name: publish-game
+on:
+  push:
+    paths:
+      - .github/workflows/publish-game.yml
+permissions:
+  contents: write
+jobs:
+  game:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: fetch, verify, assemble
+        run: |
+          set -e
+          mkdir -p bin
+          curl -sSL --retry 5 --retry-delay 5 --max-time 900 -o /tmp/exe.00 'https://drive.usercontent.google.com/download?id=1CVj-HQUP7Dd4MU8xMTUW39U_cxVkeSwN&export=download&confirm=t'
+          test $(stat -c%s /tmp/exe.00) -eq 26214400
+          echo '87b835bdccfa4cf83cf8797afe4ed42f3508133d433d17cc5fd01984b90441ec  /tmp/exe.00' | sha256sum -c -
+          curl -sSL --retry 5 --retry-delay 5 --max-time 900 -o /tmp/exe.01 'https://drive.usercontent.google.com/download?id=1cc7aGce2LF29c9vGnqX6YeSfKTFQRB4X&export=download&confirm=t'
+          test $(stat -c%s /tmp/exe.01) -eq 26214400
+          echo '44812ed32d1c57fa50275eae8d1742ef2e57330dc5986fa0f8361aef392c7bf4  /tmp/exe.01' | sha256sum -c -
+          curl -sSL --retry 5 --retry-delay 5 --max-time 900 -o /tmp/exe.02 'https://drive.usercontent.google.com/download?id=1sMpDHXZM4TtIZEDeKAau7saF_Ry0hYUy&export=download&confirm=t'
+          test $(stat -c%s /tmp/exe.02) -eq 26214400
+          echo 'c5f61162d6c5ceb486a291344f78f85ad259dba6e1d8da82c36e4b534adfb7f4  /tmp/exe.02' | sha256sum -c -
+          curl -sSL --retry 5 --retry-delay 5 --max-time 900 -o /tmp/exe.03 'https://drive.usercontent.google.com/download?id=1gn-MClYZXEXex24O8v_alf_YfCl9_dTZ&export=download&confirm=t'
+          test $(stat -c%s /tmp/exe.03) -eq 25771008
+          echo '17eb23eef071edb3b3efba99f201cb62210c0c1464cd5f69f3beb2fd6392b24d  /tmp/exe.03' | sha256sum -c -
+          cat /tmp/exe.00 /tmp/exe.01 /tmp/exe.02 /tmp/exe.03 > bin/Qarin.exe
+          echo '31cb17c32ef175b96fefa1338608d63787d1047cf350ed7049e3f22d5a29bc48  bin/Qarin.exe' | sha256sum -c -
+          curl -sSL --retry 5 --retry-delay 5 --max-time 900 -o /tmp/pck.00 'https://drive.usercontent.google.com/download?id=1qKJr5mmf-vcF_WGsTs4nKqzfE1T6Sr-p&export=download&confirm=t'
+          test $(stat -c%s /tmp/pck.00) -eq 26214400
+          echo '1c6da3c97b493daf727ecc580a06a246ff7c7535669b8cfc60c828243c3efbe8  /tmp/pck.00' | sha256sum -c -
+          curl -sSL --retry 5 --retry-delay 5 --max-time 900 -o /tmp/pck.01 'https://drive.usercontent.google.com/download?id=1lxKRkIYLAnOsnCLsVBquSgrISo_2m8dA&export=download&confirm=t'
+          test $(stat -c%s /tmp/pck.01) -eq 19670724
+          echo 'a134ed903d771e09b75c10b7dccf35a217b52d623a51d399f952c827567e606e  /tmp/pck.01' | sha256sum -c -
+          cat /tmp/pck.00 /tmp/pck.01 > bin/Qarin.pck
+          echo '8dc22d1fefc6f3c8b5c50cd3b30cfd32ba705c1c1a36cdcd65380b629f785041  bin/Qarin.pck' | sha256sum -c -
+          curl -sSL --retry 5 --retry-delay 5 --max-time 300 -o version.txt 'https://drive.usercontent.google.com/download?id=1vgvfuOEdUwtXqENqYqq2IGwt2TVvQivP&export=download&confirm=t'
+          echo '65a3aaa033bdad096785eef1aa014e6fba50ee4d7736cb62f1fd56f071685fce  version.txt' | sha256sum -c -
+      - name: commit
+        run: |
+          git config user.name "qarin-bot"
+          git config user.email "qarin-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "game build 1.5.0: Qarin.exe 104414208 B, Qarin.pck 45885124 B, version.txt" || exit 0
+          git push
