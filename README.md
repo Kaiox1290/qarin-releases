@@ -35,6 +35,19 @@ testing are:
 Measured against these links from a clean folder: full install 15,059,610 bytes; the 1.4.3 update
 downloaded 6,407,231 bytes of a 16.0 MB payload and skipped the 7 unchanged files.
 
+## Downloader limits
+
+Two known weaknesses in `QARIN.bat`, kept in the published copy rather than swapped under anyone
+mid-download:
+
+- It uses `setlocal enabledelayedexpansion`, so an install path containing an exclamation mark
+  would corrupt its variables.
+- The unpack step passes the file name to PowerShell in single quotes, so an apostrophe in the
+  folder path breaks that step.
+
+Neither can leave a half-installed launcher: every failure path deletes what it fetched and asks
+the user to run it again, and each part is verified before it is joined.
+
 ## Known limits
 
 - The Windows executable is not code-signed, so SmartScreen warns on first run. Signing costs money.
