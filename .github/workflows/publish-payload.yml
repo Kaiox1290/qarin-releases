@@ -20,19 +20,19 @@ jobs:
             if [ "$actual" != "$sha" ]; then echo "HASH MISMATCH $path"; exit 1; fi
             echo "ok $path $size"
           done <<'LIST'
-da7ab23cfafe17e21abddeb25f845790ee99222ce827ab50c0c660fd6e180f6b 2516582 bin/Qarin.exe https://drive.usercontent.google.com/download?id=1hOuiBrdbBdb81Nje7dmlDxE-_p3jPF0J&export=download&confirm=t
-9906c44b9a77cb375b53cf54b4c25d3a991d16e808221bd8bdf95e82bb591114 3250586 assets/pack_01.dat https://drive.usercontent.google.com/download?id=1lx2ZnB7TxkM8xN2eaZDUNvFcnAm2idgC&export=download&confirm=t
-ccbe323f84f5aa9a4324f2340fd1b3d21da606db4a3b2d4eedf3c4507ae245d0 1925186 assets/pack_02.dat https://drive.usercontent.google.com/download?id=1OUkdpkHeFtoSLZWFpxlS_t-FldIWmOTH&export=download&confirm=t
-5d69911cdad133c53cb457bda67575dc8d59797ecd7a8ec70584e75def77c11a 943718 assets/textures.dat https://drive.usercontent.google.com/download?id=187QVphSPL_fFccinDeXbKDWPEd175RxJ&export=download&confirm=t
-c6ea6318b40ce81641d70ecd291b175720738d59be1698a1fdcf94004d83c0e5 1258291 audio/voice_en.pak https://drive.usercontent.google.com/download?id=1Y2pARGl20j07dcqzzOer37FM1AxKyxxi&export=download&confirm=t
-12b2811bb929cd18b80e3431de0184b3b938412d996f616a34ed000ea2af955f 128346 data/strings.dat https://drive.usercontent.google.com/download?id=1o70FvgiV616vvEFoS4Zf7RPfvIhGEgec&export=download&confirm=t
-1628ded7822d57c2cbb70333718139a6b9fde78b463ad44f2d1f9506e6bdc323 2048 data/config.cfg https://drive.usercontent.google.com/download?id=1fdwYPxZTNYIpqt2qjKL0JkPiVEdgRr-g&export=download&confirm=t
-b51f68690e4dcb4eee2e3fe1935332944e3759ebcf1e69181c325a6815e0c571 2780824 maps/mp_town.pkr https://drive.usercontent.google.com/download?id=1WvDlYH_jMvGoWmWKTHqUN8lMAb5heFYl&export=download&confirm=t
-99ade0db8e7948a670f102c1e73d44fdf6b8fd146ae5c61b616e6e85e3cb66f3 2306867 maps/mp_market.pkr https://drive.usercontent.google.com/download?id=1qIFPcwDnKUQkzzt3TMUG090lMFSxsIF4&export=download&confirm=t
-b30732f909d252c8f673f5a6b64c42205072cb1355245f6c1b69e7ce9ae65935 41943 locale/en.dat https://drive.usercontent.google.com/download?id=1kt8VkaXgxFMILVGOkBIVSlu1dYzYLWJN&export=download&confirm=t
-bdbae65bdb330b302e2824ded61304b97a236ecc7dffdc4de27228881f468d8c 11 version.txt https://drive.usercontent.google.com/download?id=1zt27wDPaSvh4N8N7_fzF-dtvULMO1LUk&export=download&confirm=t
-ccbd29d0b678f3c287c5293d9a238eb418c80c8a625d06d984af1456a0b7dea7 1572864 maps/mp_roof.pkr https://drive.usercontent.google.com/download?id=1GxEZHxVFpJQRxBrEV_jMxg9Ti2VUeRsH&export=download&confirm=t
-LIST
+          da7ab23cfafe17e21abddeb25f845790ee99222ce827ab50c0c660fd6e180f6b 2516582 bin/Qarin.exe https://drive.usercontent.google.com/download?id=1hOuiBrdbBdb81Nje7dmlDxE-_p3jPF0J&export=download&confirm=t
+          9906c44b9a77cb375b53cf54b4c25d3a991d16e808221bd8bdf95e82bb591114 3250586 assets/pack_01.dat https://drive.usercontent.google.com/download?id=1lx2ZnB7TxkM8xN2eaZDUNvFcnAm2idgC&export=download&confirm=t
+          ccbe323f84f5aa9a4324f2340fd1b3d21da606db4a3b2d4eedf3c4507ae245d0 1925186 assets/pack_02.dat https://drive.usercontent.google.com/download?id=1OUkdpkHeFtoSLZWFpxlS_t-FldIWmOTH&export=download&confirm=t
+          5d69911cdad133c53cb457bda67575dc8d59797ecd7a8ec70584e75def77c11a 943718 assets/textures.dat https://drive.usercontent.google.com/download?id=187QVphSPL_fFccinDeXbKDWPEd175RxJ&export=download&confirm=t
+          c6ea6318b40ce81641d70ecd291b175720738d59be1698a1fdcf94004d83c0e5 1258291 audio/voice_en.pak https://drive.usercontent.google.com/download?id=1Y2pARGl20j07dcqzzOer37FM1AxKyxxi&export=download&confirm=t
+          12b2811bb929cd18b80e3431de0184b3b938412d996f616a34ed000ea2af955f 128346 data/strings.dat https://drive.usercontent.google.com/download?id=1o70FvgiV616vvEFoS4Zf7RPfvIhGEgec&export=download&confirm=t
+          1628ded7822d57c2cbb70333718139a6b9fde78b463ad44f2d1f9506e6bdc323 2048 data/config.cfg https://drive.usercontent.google.com/download?id=1fdwYPxZTNYIpqt2qjKL0JkPiVEdgRr-g&export=download&confirm=t
+          b51f68690e4dcb4eee2e3fe1935332944e3759ebcf1e69181c325a6815e0c571 2780824 maps/mp_town.pkr https://drive.usercontent.google.com/download?id=1WvDlYH_jMvGoWmWKTHqUN8lMAb5heFYl&export=download&confirm=t
+          99ade0db8e7948a670f102c1e73d44fdf6b8fd146ae5c61b616e6e85e3cb66f3 2306867 maps/mp_market.pkr https://drive.usercontent.google.com/download?id=1qIFPcwDnKUQkzzt3TMUG090lMFSxsIF4&export=download&confirm=t
+          b30732f909d252c8f673f5a6b64c42205072cb1355245f6c1b69e7ce9ae65935 41943 locale/en.dat https://drive.usercontent.google.com/download?id=1kt8VkaXgxFMILVGOkBIVSlu1dYzYLWJN&export=download&confirm=t
+          bdbae65bdb330b302e2824ded61304b97a236ecc7dffdc4de27228881f468d8c 11 version.txt https://drive.usercontent.google.com/download?id=1zt27wDPaSvh4N8N7_fzF-dtvULMO1LUk&export=download&confirm=t
+          ccbd29d0b678f3c287c5293d9a238eb418c80c8a625d06d984af1456a0b7dea7 1572864 maps/mp_roof.pkr https://drive.usercontent.google.com/download?id=1GxEZHxVFpJQRxBrEV_jMxg9Ti2VUeRsH&export=download&confirm=t
+          LIST
       - name: commit
         run: |
           git config user.name "qarin-bot"
